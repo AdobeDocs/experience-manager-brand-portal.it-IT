@@ -742,8 +742,8 @@ In Brand Portal versione 6.4.2 e successive viene utilizzata l’interfaccia OAu
 
 ## Miglioramenti della ricerca
 
-Gli amministratori possono fare in modo che i predicati di proprietà non facciano distinzione tra maiuscole e minuscole utilizzando il Predicato di proprietà aggiornato, che prevede un controllo per l’opzione Ignora maiuscole/minuscole. Questa opzione è disponibile per Predicato di proprietà e Predicato di proprietà con più valori.\
-Tuttavia, la ricerca senza distinzione tra maiuscole e minuscole è relativamente più lenta della ricerca predefinita per Predicato di proprietà. Se nel filtro di ricerca sono presenti troppi predicati senza distinzione tra maiuscole e minuscole, la ricerca può subire rallentamenti. Adobe consiglia di utilizzare la ricerca senza distinzione tra maiuscole e minuscole in modo non eccessivo.
+Gli amministratori possono fare in modo che i predicati di proprietà non siano soggetti a distinzione maiuscole/minuscole utilizzando il Predicato di proprietà aggiornato, che prevede un controllo per l’opzione Ignora maiuscole/minuscole. Questa opzione è disponibile per Predicato di proprietà e Predicato di proprietà con più valori.\
+Tuttavia, la ricerca senza distinzione maiuscole/minuscole è relativamente più lenta della ricerca predefinita per Predicato di proprietà. Se nel filtro di ricerca sono presenti troppi predicati senza distinzione maiuscole/minuscole, la ricerca può subire rallentamenti. Adobe consiglia di utilizzare la ricerca senza distinzione maiuscole/minuscole in modo non eccessivo.
 
 ## Che cosa è cambiato nella versione 6.4.1 {#what-changed-in-2}
 

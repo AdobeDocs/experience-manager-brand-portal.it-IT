@@ -60,7 +60,7 @@ Per cercare le risorse in Brand Portal:
    >* Per visualizzare i suggerimenti di ricerca in Omnisearch, sono necessari almeno 3 caratteri.
    >* Quando si cerca `mountain biking`, Omnisearch restituisce tutte le risorse nei risultati di ricerca che hanno sia `mountain` che `biking` disponibili nei campi di metadati. Ad esempio, `mountain` nel campo `Title` e `biking` nel campo `Description`. Entrambi i termini devono essere disponibili nei campi di metadati per essere visualizzati nei risultati della ricerca. Tuttavia, Omnisearch restituisce la risorsa nei risultati della ricerca anche se nel campo dei metadati Tag avanzati è disponibile solo uno dei due termini. Supponiamo ad esempio che una risorsa abbia `mountain` come tag avanzati ma manchi `biking` in qualsiasi altro campo di metadati. Quindi si cerca `mountain biking`. Omnisearch restituisce ancora la risorsa nei risultati della ricerca. Questo flusso di lavoro assicura che non vadano perse le risorse con i tag rilevanti.
 
-1. Seleziona dai suggerimenti correlati visualizzati nell’elenco a discesa per accedere rapidamente alle risorse rilevanti.
+1. Select dai suggerimenti correlati visualizzati nell’elenco a discesa per accedere rapidamente alle risorse rilevanti.
 
    ![](assets/assets-search-result.png)
 
