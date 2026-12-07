@@ -27,11 +27,9 @@ topic_v2:
     internal-label: Administration
 source-git-commit: e48edcb1ed5d76686794f7a7ed6389c7f4ab1ed3
 workflow-type: tm+mt
-source-wordcount: 1363
+source-wordcount: '1363'
 ht-degree: 9%
-
 ---
-
 # Utilizzare i facet di ricerca personalizzati {#use-custom-search-facets}
 
 Gli amministratori possono aggiungere predicati di ricerca al pannello [!UICONTROL Filtri] per personalizzare la ricerca e renderla versatile.
@@ -62,7 +60,7 @@ Puoi utilizzare vari predicati di ricerca per personalizzare il pannello **[!UIC
 
    ![](assets/edit-search-form-1.png)
 
-1. Nella pagina [!UICONTROL Modifica modulo di ricerca], trascina un predicato dalla scheda [!UICONTROL Seleziona predicato] al riquadro principale. Trascinare ad esempio **[!UICONTROL Predicato proprietà]**.
+1. Nella pagina [!UICONTROL Modifica modulo di ricerca], trascina un predicato dalla scheda [!UICONTROL Predicato Select] al riquadro principale. Trascinare ad esempio **[!UICONTROL Predicato proprietà]**.
 
    Il campo **[!UICONTROL Proprietà]** viene visualizzato nel riquadro principale e la scheda **[!UICONTROL Impostazioni]** a destra visualizza i predicati delle proprietà.
 
@@ -74,8 +72,8 @@ Puoi utilizzare vari predicati di ricerca per personalizzare il pannello **[!UIC
 
 1. Nella scheda **[!UICONTROL Impostazioni]** immettere un&#39;etichetta, un testo segnaposto e una descrizione per il predicato proprietà.
 
-   * Selezionare **[!UICONTROL Ricerca parziale]** se si desidera consentire la ricerca parziale per frase (e con caratteri jolly) delle risorse in base al valore di proprietà specificato. Per impostazione predefinita, il predicato supporta la ricerca full-text.
-   * Seleziona **[!UICONTROL Ignora maiuscole/minuscole]** se vuoi che la ricerca delle risorse basata sul valore della proprietà non faccia distinzione tra maiuscole e minuscole. Per impostazione predefinita, la ricerca dei valori delle proprietà nel filtro di ricerca fa distinzione tra maiuscole e minuscole.
+   * Select **[!UICONTROL Ricerca parziale]**, se si desidera consentire la ricerca parziale per frase (e con caratteri jolly) delle risorse in base al valore della proprietà specificato. Per impostazione predefinita, il predicato supporta la ricerca full-text.
+   * Select **[!UICONTROL Ignora maiuscole/minuscole]** se si desidera che la ricerca delle risorse basata sul valore della proprietà non faccia distinzione tra maiuscole e minuscole. Per impostazione predefinita, la ricerca dei valori delle proprietà nel filtro di ricerca fa distinzione tra maiuscole e minuscole.
 
    >[!NOTE]
    >

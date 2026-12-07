@@ -228,7 +228,7 @@ To activate Brand Portal on your AEM Assets as a Cloud Service instance:
 
 ![View Status](assets/create-environment5.png)
 
-See [activate Brand Portal on AEM Assets as a Cloud Service](https://experienceleague.adobe.com/it/docs/experience-manager-cloud-service/content/assets/brand-portal/configure-aem-assets-with-brand-portal).
+See [activate Brand Portal on AEM Assets as a Cloud Service](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/assets/brand-portal/configure-aem-assets-with-brand-portal).
 
 ### Asset Sourcing on AEM Assets as a Cloud Service {#asset-sourcing-on-cloud-service}
 
@@ -236,7 +236,7 @@ The Asset Sourcing feature is now available on AEM Assets as a Cloud Service. Th
 
 Earlier, Asset Sourcing was only available on AEM Assets (on premise and managed service). 
 
-See [Asset Sourcing in Brand Portal](https://experienceleague.adobe.com/it/docs/experience-manager-brand-portal/using/asset-sourcing-in-brand-portal/brand-portal-asset-sourcing).
+See [Asset Sourcing in Brand Portal](https://experienceleague.adobe.com/en/docs/experience-manager-brand-portal/using/asset-sourcing-in-brand-portal/brand-portal-asset-sourcing).
 -->
 
 ### Download risorsa {#asset-download-setting}
@@ -742,8 +742,8 @@ In Brand Portal versione 6.4.2 e successive viene utilizzata l’interfaccia OAu
 
 ## Miglioramenti della ricerca
 
-Gli amministratori possono fare in modo che i predicati di proprietà non facciano distinzione tra maiuscole e minuscole utilizzando il Predicato di proprietà aggiornato, che prevede un controllo per l’opzione Ignora maiuscole/minuscole. Questa opzione è disponibile per Predicato di proprietà e Predicato di proprietà con più valori.\
-Tuttavia, la ricerca senza distinzione tra maiuscole e minuscole è relativamente più lenta della ricerca predefinita per Predicato di proprietà. Se nel filtro di ricerca sono presenti troppi predicati senza distinzione tra maiuscole e minuscole, la ricerca può subire rallentamenti. Adobe consiglia di utilizzare la ricerca senza distinzione tra maiuscole e minuscole in modo non eccessivo.
+Gli amministratori possono fare in modo che i predicati di proprietà non siano soggetti a distinzione maiuscole/minuscole utilizzando il Predicato di proprietà aggiornato, che prevede un controllo per l’opzione Ignora maiuscole/minuscole. Questa opzione è disponibile per Predicato di proprietà e Predicato di proprietà con più valori.\
+Tuttavia, la ricerca senza distinzione maiuscole/minuscole è relativamente più lenta della ricerca predefinita per Predicato di proprietà. Se nel filtro di ricerca sono presenti troppi predicati senza distinzione maiuscole/minuscole, la ricerca può subire rallentamenti. Adobe consiglia di utilizzare la ricerca senza distinzione maiuscole/minuscole in modo non eccessivo.
 
 ## Che cosa è cambiato nella versione 6.4.1 {#what-changed-in-2}
 
